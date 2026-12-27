@@ -1,0 +1,356 @@
+{
+  "synthetic": true,
+  "note": "All records are fabricated for a software demo.",
+  "patients": [
+    {
+      "id": "PAT-001",
+      "age_band": "55-64",
+      "conditions": [
+        "type 2 diabetes",
+        "hypertension"
+      ],
+      "allergy_status": "recorded_none",
+      "allergies": []
+    },
+    {
+      "id": "PAT-002",
+      "age_band": "45-54",
+      "conditions": [
+        "hypertension",
+        "hyperlipidemia"
+      ],
+      "allergy_status": "not_recorded",
+      "allergies": []
+    },
+    {
+      "id": "PAT-003",
+      "age_band": "65-74",
+      "conditions": [
+        "allergic asthma",
+        "hypertension"
+      ],
+      "allergy_status": "recorded",
+      "allergies": [
+        [
+          "penicillin",
+          "anaphylaxis",
+          "documented"
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "patient": "PAT-001",
+      "date": "2026-09-18",
+      "kind": "follow-up",
+      "text": "Diabetes and blood pressure review; medication adherence discussed."
+    },
+    {
+      "patient": "PAT-001",
+      "date": "2026-10-06",
+      "kind": "lab-review",
+      "text": "Review of recent labs; no change to plan."
+    },
+    {
+      "patient": "PAT-001",
+      "date": "2026-11-02",
+      "kind": "follow-up",
+      "text": "Blood pressure at target; continue current medications."
+    },
+    {
+      "patient": "PAT-001",
+      "date": "2026-12-01",
+      "kind": "med-review",
+      "text": "Medication review; aspirin discontinued after bleeding discussion."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-09-25",
+      "kind": "follow-up",
+      "text": "Blood pressure review; anticoagulation discussed after clinic note."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-10-20",
+      "kind": "lab-review",
+      "text": "INR and renal function reviewed; dose unchanged."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-11-17",
+      "kind": "follow-up",
+      "text": "Muscle symptoms discussed; statin continued."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-12-08",
+      "kind": "med-review",
+      "text": "Medication review; over-the-counter pain relief questioned."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-09-30",
+      "kind": "follow-up",
+      "text": "Asthma control review; inhaler technique checked."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-10-27",
+      "kind": "lab-review",
+      "text": "Renal function and lipids reviewed."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-11-24",
+      "kind": "follow-up",
+      "text": "Blood pressure reviewed; continue current plan."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-12-15",
+      "kind": "med-review",
+      "text": "Antibiotic course reviewed; allergy history confirmed."
+    }
+  ],
+  "labs": [
+    {
+      "patient": "PAT-001",
+      "analyte": "HbA1c",
+      "value": "7.2",
+      "unit": "%",
+      "reference": "5.7-6.4",
+      "flag": "high",
+      "sequence": 1
+    },
+    {
+      "patient": "PAT-001",
+      "analyte": "Creatinine",
+      "value": "1.1",
+      "unit": "mg/dL",
+      "reference": "0.6-1.1",
+      "flag": "normal",
+      "sequence": 2
+    },
+    {
+      "patient": "PAT-001",
+      "analyte": "eGFR",
+      "value": "78",
+      "unit": "mL/min",
+      "reference": ">=60",
+      "flag": "normal",
+      "sequence": 3
+    },
+    {
+      "patient": "PAT-002",
+      "analyte": "INR",
+      "value": "3.4",
+      "unit": "ratio",
+      "reference": "2.0-3.0",
+      "flag": "high",
+      "sequence": 1
+    },
+    {
+      "patient": "PAT-002",
+      "analyte": "Creatinine",
+      "value": "1.4",
+      "unit": "mg/dL",
+      "reference": "0.6-1.1",
+      "flag": "high",
+      "sequence": 2
+    },
+    {
+      "patient": "PAT-003",
+      "analyte": "Creatinine",
+      "value": "0.9",
+      "unit": "mg/dL",
+      "reference": "0.6-1.1",
+      "flag": "normal",
+      "sequence": 1
+    },
+    {
+      "patient": "PAT-003",
+      "analyte": "Potassium",
+      "value": "4.1",
+      "unit": "mmol/L",
+      "reference": "3.5-5.1",
+      "flag": "normal",
+      "sequence": 2
+    },
+    {
+      "patient": "PAT-003",
+      "analyte": "LDL cholesterol",
+      "value": "118",
+      "unit": "mg/dL",
+      "reference": "<100",
+      "flag": "high",
+      "sequence": 3
+    }
+  ],
+  "prescriptions": [
+    {
+      "patient": "PAT-001",
+      "name": "metformin",
+      "strength": "500 mg",
+      "direction": "BID",
+      "indication": "type 2 diabetes",
+      "status": "active",
+      "sequence": 1
+    },
+    {
+      "patient": "PAT-001",
+      "name": "lisinopril",
+      "strength": "10 mg",
+      "direction": "once daily",
+      "indication": "hypertension",
+      "status": "active",
+      "sequence": 2
+    },
+    {
+      "patient": "PAT-001",
+      "name": "aspirin",
+      "strength": "75 mg",
+      "direction": "once daily",
+      "indication": "primary prevention",
+      "status": "discontinued",
+      "sequence": 3
+    },
+    {
+      "patient": "PAT-002",
+      "name": "warfarin",
+      "strength": "5 mg",
+      "direction": "once daily",
+      "indication": "anticoagulation",
+      "status": "active",
+      "sequence": 1
+    },
+    {
+      "patient": "PAT-002",
+      "name": "ibuprofen",
+      "strength": "400 mg",
+      "direction": "every 8 hours as needed",
+      "indication": "pain",
+      "status": "active",
+      "sequence": 2
+    },
+    {
+      "patient": "PAT-002",
+      "name": "atorvastatin",
+      "strength": "20 mg",
+      "direction": "once daily",
+      "indication": "hyperlipidemia",
+      "status": "active",
+      "sequence": 3
+    },
+    {
+      "patient": "PAT-002",
+      "name": "acetaminophen",
+      "strength": "500 mg",
+      "direction": "every 8 hours as needed",
+      "indication": "pain",
+      "status": "active",
+      "sequence": 4
+    },
+    {
+      "patient": "PAT-003",
+      "name": "amoxicillin",
+      "strength": "500 mg",
+      "direction": "three times daily for 5 days",
+      "indication": "respiratory infection",
+      "status": "active",
+      "sequence": 1
+    },
+    {
+      "patient": "PAT-003",
+      "name": "salbutamol",
+      "strength": "100 mcg",
+      "direction": "as needed",
+      "indication": "asthma",
+      "status": "active",
+      "sequence": 2
+    },
+    {
+      "patient": "PAT-003",
+      "name": "atorvastatin",
+      "strength": "20 mg",
+      "direction": "once daily",
+      "indication": "hyperlipidemia",
+      "status": "active",
+      "sequence": 3
+    }
+  ],
+  "encounters": [
+    {
+      "patient": "PAT-001",
+      "date": "2026-09-18",
+      "kind": "follow-up",
+      "text": "Diabetes and blood pressure review; medication adherence discussed."
+    },
+    {
+      "patient": "PAT-001",
+      "date": "2026-10-06",
+      "kind": "lab-review",
+      "text": "Review of recent labs; no change to plan."
+    },
+    {
+      "patient": "PAT-001",
+      "date": "2026-11-02",
+      "kind": "follow-up",
+      "text": "Blood pressure at target; continue current medications."
+    },
+    {
+      "patient": "PAT-001",
+      "date": "2026-12-01",
+      "kind": "med-review",
+      "text": "Medication review; aspirin discontinued after bleeding discussion."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-09-25",
+      "kind": "follow-up",
+      "text": "Blood pressure review; anticoagulation discussed after clinic note."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-10-20",
+      "kind": "lab-review",
+      "text": "INR and renal function reviewed; dose unchanged."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-11-17",
+      "kind": "follow-up",
+      "text": "Muscle symptoms discussed; statin continued."
+    },
+    {
+      "patient": "PAT-002",
+      "date": "2026-12-08",
+      "kind": "med-review",
+      "text": "Medication review; over-the-counter pain relief questioned."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-09-30",
+      "kind": "follow-up",
+      "text": "Asthma control review; inhaler technique checked."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-10-27",
+      "kind": "lab-review",
+      "text": "Renal function and lipids reviewed."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-11-24",
+      "kind": "follow-up",
+      "text": "Blood pressure reviewed; continue current plan."
+    },
+    {
+      "patient": "PAT-003",
+      "date": "2026-12-15",
+      "kind": "med-review",
+      "text": "Antibiotic course reviewed; allergy history confirmed."
+    }
+  ]
+}

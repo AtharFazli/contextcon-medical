@@ -1,0 +1,2 @@
+# No third-party runtime dependencies: the demo uses the Python standard library.
+# If you add a web framework or an MCP SDK, pin it here with a lockfile after the skeleton works.
